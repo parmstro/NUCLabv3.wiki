@@ -15,6 +15,9 @@
   - Recommended: Cooler Master MPY-750V-AGBAG-US V2 Gold 750W 80+Gold Full Modular 
   - This PS has 5 SATA Power outlets to deliver 4 to the distribution board + 1 for Fans
 
+- 1 Custom Power Distribution Board
+  - You make this or have it made. Use the [New Power Distribution Board Drawing](https://github.com/parmstro/NUCLabv3/blob/main/CircuitBoards/NewPowerBoardwPositioningHoles.fzz). Aisler will make these. 
+
 - 1 Gb Ethernet Switch 12V
   - Mounting Holes on Side A are for D-Link DGS-1016C v.B1 Gigabit Ethernet Switch (case removed)
   - This switch has the right size and the right power for the job. It works. Nothing special.
